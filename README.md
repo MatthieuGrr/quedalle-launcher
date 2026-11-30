@@ -12,6 +12,8 @@ just text on tiles.
 
 [<img src="https://fdroid.gitlab.io/artwork/badge/get-it-on.png" alt="Get it on F-Droid" height="80">](https://f-droid.org/packages/dev.mlg.quedalle/)
 
+[![F-Droid downloads](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fgithub.com%2Fkitswas%2Ffdroid-metrics-dashboard%2Fraw%2Frefs%2Fheads%2Fmain%2Fprocessed%2Ftotal%2Fdev.mlg.quedalle.json&query=%24.total_downloads&logo=fdroid&label=F-Droid%20downloads)](https://github.com/kitswas/fdroid-metrics-dashboard)
+
 ## Screenshots
 
 <p align="center">
