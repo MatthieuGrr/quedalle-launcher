@@ -12,7 +12,12 @@ just text on tiles.
 
 [<img src="https://fdroid.gitlab.io/artwork/badge/get-it-on.png" alt="Get it on F-Droid" height="80">](https://f-droid.org/packages/dev.mlg.quedalle/)
 
-[![F-Droid downloads](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fgithub.com%2Fkitswas%2Ffdroid-metrics-dashboard%2Fraw%2Frefs%2Fheads%2Fmain%2Fprocessed%2Ftotal%2Fdev.mlg.quedalle.json&query=%24.total_downloads&logo=fdroid&label=F-Droid%20downloads)](https://github.com/kitswas/fdroid-metrics-dashboard)
+[![F-Droid downloads](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fgithub.com%2Fkitswas%2Ffdroid-metrics-dashboard%2Fraw%2Frefs%2Fheads%2Fmain%2Fprocessed%2Ftotal%2Fdev.mlg.quedalle.json&query=%24.total_downloads&logo=fdroid&label=F-Droid%20downloads%20%28min.%29)](https://github.com/kitswas/fdroid-metrics-dashboard)
+[![GitHub downloads](https://img.shields.io/github/downloads/MatthieuGrr/quedalle-launcher/total?logo=github&label=GitHub%20downloads)](https://github.com/MatthieuGrr/quedalle-launcher/releases)
+
+<sub>To protect its users' privacy, F-Droid only reports a download once the file
+has been fetched at least 100 times in a week from the same mirror, so the F-Droid
+figure is a lower bound, not a true total.</sub>
 
 ## Screenshots
 
